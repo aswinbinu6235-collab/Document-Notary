@@ -1,0 +1,5 @@
+{
+  "name": "BlockSeal Notary",
+  "description": "A sophisticated blockchain-powered document notary system that ensures integrity, authenticity, and immutability through cryptographic hashing and AI-driven document analysis.",
+  "requestFramePermissions": []
+}
